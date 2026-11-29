@@ -15,9 +15,9 @@ Seed = 42. Official train/val/test split is fixed; tuning uses train+val only; t
 ## Team
 | Member | Role |
 |---|---|
-| ... | data & integrity checks |
-| ... | classical baseline |
-| ... | representations (AE / ResNet / DINO) |
-| ... | ensembles |
-| ... | CBIR + demo |
-| ... | evaluation & report |
+| BOUANZOUL Lydia | data & integrity checks |
+| CHAREF Wissam | classical baseline |
+| TARCHOUNE Aicha | representations (AE / ResNet / DINO) |
+| TAKHERROUBT Manel | ensembles |
+| MERDAS Manel | CBIR + demo |
+| KHARCHOUCHE Mohamed Wassim | evaluation & report |
