@@ -3,7 +3,7 @@ Visual recognition and anomaly detection of pharmaceutical tablets (Pattern Reco
 
 ## Run
 1. Open `PharmaVision_Pattern_Recognition_Project_v2.ipynb` in Google Colab (GPU recommended), Run all.
-2. Dataset is downloaded automatically from Kaggle (`tahirlee/pharmaceutical-tablets-dataset`). Check its license on the Kaggle page.
+2. Dataset is downloaded automatically from Kaggle (`tahirlee/pharmaceutical-tablets-dataset`).
 3. Outputs (results CSV, embeddings, selected model) go to `outputs/`.
 
 ## Pipeline
