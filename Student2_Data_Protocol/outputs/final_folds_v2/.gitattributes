@@ -1,0 +1,2 @@
+# Keep the exact bytes, so that the MD5 of folds.csv stays valid after a clone on Windows
+* -text

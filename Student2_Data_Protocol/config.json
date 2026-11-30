@@ -1,0 +1,16 @@
+{
+  "project": "PharmaVision AI - Student 2 - Data Protocol",
+  "seed": 42,
+  "n_folds": 5,
+  "class_mapping": {
+    "normal": 0,
+    "defective": 1
+  },
+  "dataset_dir": "",
+  "dataset_zip_candidates": [
+    "data/PharmaVision.zip",
+    "../Student1_Classical_Baseline/data/PharmaVision.zip"
+  ],
+  "student1_data_dir": "../Student1_Classical_Baseline/data",
+  "fold_search_restarts": 200
+}

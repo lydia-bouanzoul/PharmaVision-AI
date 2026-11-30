@@ -1,0 +1,14 @@
+# PharmaVision AI - Student 1 - Classical Baseline
+# Minimum versions, so that Colab can keep its own compatible versions.
+# The "tested" versions are those of the isolated environment used to check this notebook
+# (the same versions as the ones printed by the V2 notebook). The exact versions of YOUR run are
+# written to outputs/config/environment.json.
+numpy>=1.26             # tested 2.4.6
+pandas>=2.2             # tested 2.2.3
+scipy>=1.13             # tested 1.16.3
+scikit-learn>=1.6,<2    # tested 1.6.1
+scikit-image>=0.24      # tested 0.25.2
+opencv-python>=4.9      # tested 5.0.0.93
+matplotlib>=3.8         # tested 3.10.0
+joblib>=1.4             # tested 1.6.0
+kagglehub>=0.3          # optional: only if use_kaggle_download = true (not tested)

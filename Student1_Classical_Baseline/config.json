@@ -1,0 +1,35 @@
+{
+  "project": "PharmaVision AI - Student 1 - Classical Baseline",
+  "seed": 42,
+  "class_mapping": { "normal": 0, "defective": 1 },
+  "positive_class": "defective",
+  "paths": {
+    "dataset_dir": "",
+    "dataset_zip": "data/PharmaVision.zip",
+    "use_kaggle_download": false,
+    "folds_csv": "data/folds.csv",
+    "outputs_dir": "outputs"
+  },
+  "image_size": 224,
+  "resize_mode": "stretch",
+  "n_folds": 5,
+  "combinations": [
+    ["HOG"],
+    ["LBP"],
+    ["Color"],
+    ["HOG", "LBP"],
+    ["HOG", "Color"],
+    ["LBP", "Color"],
+    ["HOG", "LBP", "Color"]
+  ],
+  "grid": {
+    "hog_pca_variance": [null, 0.95],
+    "linear_C": [0.01, 0.1, 1, 10, 100],
+    "rbf_C": [0.1, 1, 10, 100],
+    "rbf_gamma": ["scale", 0.03, 0.1, 3.0]
+  },
+  "selection_metric": "mean outer-fold ROC-AUC (grouped)",
+  "threshold_rules": ["0.5", "F2"],
+  "bootstrap_samples": 1000,
+  "run_sensitivity_study": true
+}

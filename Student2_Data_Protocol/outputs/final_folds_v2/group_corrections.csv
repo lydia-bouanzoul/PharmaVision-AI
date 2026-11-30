@@ -1,0 +1,107 @@
+image_id,new_group_id,reviewer,reason,old_group_id,change_type
+train/normal/11.jpg,D15B,AI visual audit (Claude) - not a human reviewer,Split: caplets,D15,renamed_remaining_part_after_split
+train/normal/122.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/123.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/126.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/127.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+train/normal/13.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/144.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/148.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+train/normal/149.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/152.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/153.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+train/normal/154.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/159.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+train/normal/161.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+train/normal/162.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+train/normal/164.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/169.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+train/normal/17.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/28.jpeg,D15B,AI visual audit (Claude) - not a human reviewer,Split: caplets,D15,renamed_remaining_part_after_split
+train/normal/29.jpeg,D15B,AI visual audit (Claude) - not a human reviewer,Split: caplets,D15,renamed_remaining_part_after_split
+train/normal/3.jpg,D15A,AI visual audit (Claude) - not a human reviewer,Split: lens-shaped oval tablet,D15,split_to_new_group
+train/normal/4.jpg,D15A,AI visual audit (Claude) - not a human reviewer,Split: lens-shaped oval tablet,D15,split_to_new_group
+train/normal/46.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/5.jpg,D15B,AI visual audit (Claude) - not a human reviewer,Split: caplets,D15,renamed_remaining_part_after_split
+train/normal/50.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+train/normal/51.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/52.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/54.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/55.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+train/normal/56.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/6.jpeg,D15B,AI visual audit (Claude) - not a human reviewer,Split: caplets,D15,renamed_remaining_part_after_split
+train/normal/60.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+train/normal/64.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/normal/98.jpeg,D15B,AI visual audit (Claude) - not a human reviewer,Split: caplets,D15,renamed_remaining_part_after_split
+train/defective/174.jpeg,D20A,AI visual audit (Claude) - not a human reviewer,Split: caplet with parallel sides (SEARLE / scored),D20,renamed_remaining_part_after_split
+train/defective/175.jpeg,D20A,AI visual audit (Claude) - not a human reviewer,Split: caplet with parallel sides (SEARLE / scored),D20,renamed_remaining_part_after_split
+train/defective/176.jpeg,D20A,AI visual audit (Claude) - not a human reviewer,Split: caplet with parallel sides (SEARLE / scored),D20,renamed_remaining_part_after_split
+train/defective/177.jpeg,D20A,AI visual audit (Claude) - not a human reviewer,Split: caplet with parallel sides (SEARLE / scored),D20,renamed_remaining_part_after_split
+train/defective/178.jpeg,D20A,AI visual audit (Claude) - not a human reviewer,Split: caplet with parallel sides (SEARLE / scored),D20,renamed_remaining_part_after_split
+train/defective/179.jpeg,D20A,AI visual audit (Claude) - not a human reviewer,Split: caplet with parallel sides (SEARLE / scored),D20,renamed_remaining_part_after_split
+train/defective/181.jpeg,D20A,AI visual audit (Claude) - not a human reviewer,Split: caplet with parallel sides (SEARLE / scored),D20,renamed_remaining_part_after_split
+train/defective/20.jpeg,D20B,AI visual audit (Claude) - not a human reviewer,Split: elliptical tablet,D20,split_to_new_group
+train/defective/21.jpeg,D20B,AI visual audit (Claude) - not a human reviewer,Split: elliptical tablet,D20,split_to_new_group
+train/defective/27.jpeg,D20B,AI visual audit (Claude) - not a human reviewer,Split: elliptical tablet,D20,split_to_new_group
+train/defective/38.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+train/defective/4.jpeg,D20B,AI visual audit (Claude) - not a human reviewer,Split: elliptical tablet,D20,split_to_new_group
+train/defective/45.jpeg,D20A,AI visual audit (Claude) - not a human reviewer,Split: caplet with parallel sides (SEARLE / scored),D20,renamed_remaining_part_after_split
+train/defective/60.jpeg,D20A,AI visual audit (Claude) - not a human reviewer,Split: caplet with parallel sides (SEARLE / scored),D20,renamed_remaining_part_after_split
+train/defective/61.jpeg,D20A,AI visual audit (Claude) - not a human reviewer,Split: caplet with parallel sides (SEARLE / scored),D20,renamed_remaining_part_after_split
+train/defective/62.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Split: narrow K|K or plain caplet (length/width about 1.8-2.06),D03,split_to_new_group
+train/defective/64.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+train/defective/65.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+train/defective/66.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+train/defective/8.jpeg,D20B,AI visual audit (Claude) - not a human reviewer,Split: elliptical tablet,D20,split_to_new_group
+train/defective/9.jpeg,D20B,AI visual audit (Claude) - not a human reviewer,Split: elliptical tablet,D20,split_to_new_group
+train/defective/91.jpeg,D03A,AI visual audit (Claude) - not a human reviewer,Split: wide ISM tablet (length/width about 1.6),D03,renamed_remaining_part_after_split
+test/normal/1.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/normal/2.jpeg,T05A,AI visual audit (Claude) - not a human reviewer,Split: long scored caplet,T05,renamed_remaining_part_after_split
+test/normal/3.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/normal/32.jpeg,T01B,AI visual audit (Claude) - not a human reviewer,Split: elliptical dHP tablet,T01,split_to_new_group
+test/normal/33.jpeg,T01B,AI visual audit (Claude) - not a human reviewer,Split: elliptical dHP tablet,T01,split_to_new_group
+test/normal/34.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/normal/36.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/normal/39.jpeg,T05A,AI visual audit (Claude) - not a human reviewer,Split: long scored caplet,T05,renamed_remaining_part_after_split
+test/normal/40.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/normal/42.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/normal/50.jpeg,T05A,AI visual audit (Claude) - not a human reviewer,Split: long scored caplet,T05,renamed_remaining_part_after_split
+test/normal/55.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/normal/56.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/normal/57.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/normal/7.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/normal/70.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/normal/75.jpeg,T03A,AI visual audit (Claude) - not a human reviewer,Split: WELLCOME A6L tablet,T03,renamed_remaining_part_after_split
+test/normal/76.jpeg,T03A,AI visual audit (Claude) - not a human reviewer,Split: WELLCOME A6L tablet,T03,renamed_remaining_part_after_split
+test/normal/77.jpeg,T03A,AI visual audit (Claude) - not a human reviewer,Split: WELLCOME A6L tablet,T03,renamed_remaining_part_after_split
+test/normal/78.jpeg,T03A,AI visual audit (Claude) - not a human reviewer,Split: WELLCOME A6L tablet,T03,renamed_remaining_part_after_split
+test/normal/79.jpeg,T03A,AI visual audit (Claude) - not a human reviewer,Split: WELLCOME A6L tablet,T03,renamed_remaining_part_after_split
+test/normal/80.jpeg,T03A,AI visual audit (Claude) - not a human reviewer,Split: WELLCOME A6L tablet,T03,renamed_remaining_part_after_split
+test/normal/81.jpeg,T03A,AI visual audit (Claude) - not a human reviewer,Split: WELLCOME A6L tablet,T03,renamed_remaining_part_after_split
+test/normal/82.jpeg,T03A,AI visual audit (Claude) - not a human reviewer,Split: WELLCOME A6L tablet,T03,renamed_remaining_part_after_split
+test/normal/84.jpeg,D15B,AI visual audit (Claude) - not a human reviewer,Merged T31 into the group of train/normal/98: same photograph,T31,merge_or_move
+test/normal/86.jpeg,T03B,AI visual audit (Claude) - not a human reviewer,Split: bevelled scored tablet,T03,split_to_new_group
+test/normal/87.jpeg,T03B,AI visual audit (Claude) - not a human reviewer,Split: bevelled scored tablet,T03,split_to_new_group
+test/normal/88.jpeg,T03B,AI visual audit (Claude) - not a human reviewer,Split: bevelled scored tablet,T03,split_to_new_group
+test/normal/89.jpeg,T03B,AI visual audit (Claude) - not a human reviewer,Split: bevelled scored tablet,T03,split_to_new_group
+test/defective/1.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/defective/2.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/defective/37.jpeg,D08,AI visual audit (Claude) - not a human reviewer,Moved from T09: same crack path as train/normal/53 and validation/defective/25,T09,merge_or_move
+test/defective/38.jpeg,T05B,AI visual audit (Claude) - not a human reviewer,Split: wider unscored caplet,T05,split_to_new_group
+test/defective/39.jpeg,D08,AI visual audit (Claude) - not a human reviewer,Moved from T09: same crack path as train/normal/53 and validation/defective/25,T09,merge_or_move
+test/defective/49.jpeg,T05B,AI visual audit (Claude) - not a human reviewer,Split: wider unscored caplet,T05,split_to_new_group
+test/defective/5.jpeg,D03B,AI visual audit (Claude) - not a human reviewer,Moved from T04 (GETZ): same broken outline as train/defective/62,T04,merge_or_move
+test/defective/58.jpeg,T03A,AI visual audit (Claude) - not a human reviewer,Split: WELLCOME A6L tablet,T03,renamed_remaining_part_after_split
+test/defective/60.jpeg,T03A,AI visual audit (Claude) - not a human reviewer,Split: WELLCOME A6L tablet,T03,renamed_remaining_part_after_split
+test/defective/61.jpeg,D11,AI visual audit (Claude) - not a human reviewer,Merged T37 into D11: same break as train/defective/86,T37,merge_or_move
+test/defective/62.jpeg,T03A,AI visual audit (Claude) - not a human reviewer,Split: WELLCOME A6L tablet,T03,renamed_remaining_part_after_split
+test/defective/63.jpeg,T03A,AI visual audit (Claude) - not a human reviewer,Split: WELLCOME A6L tablet,T03,renamed_remaining_part_after_split
+test/defective/64.jpeg,T03A,AI visual audit (Claude) - not a human reviewer,Split: WELLCOME A6L tablet,T03,renamed_remaining_part_after_split
+test/defective/65.jpeg,T03B,AI visual audit (Claude) - not a human reviewer,Split: bevelled scored tablet,T03,split_to_new_group
+test/defective/66.jpeg,T03B,AI visual audit (Claude) - not a human reviewer,Split: bevelled scored tablet,T03,split_to_new_group
+test/defective/67.jpeg,T03B,AI visual audit (Claude) - not a human reviewer,Split: bevelled scored tablet,T03,split_to_new_group
+test/defective/68.jpeg,T03B,AI visual audit (Claude) - not a human reviewer,Split: bevelled scored tablet,T03,split_to_new_group
+test/defective/71.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/defective/8.jpeg,T01A,AI visual audit (Claude) - not a human reviewer,Split: dHP / MCL caplet,T01,renamed_remaining_part_after_split
+test/defective/87.jpeg,T05A,AI visual audit (Claude) - not a human reviewer,Split: long scored caplet,T05,renamed_remaining_part_after_split
+test/defective/89.jpeg,T05A,AI visual audit (Claude) - not a human reviewer,Split: long scored caplet,T05,renamed_remaining_part_after_split
