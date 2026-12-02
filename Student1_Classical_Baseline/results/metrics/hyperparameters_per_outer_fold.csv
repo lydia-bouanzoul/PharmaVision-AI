@@ -1,0 +1,36 @@
+model,fold,kernel,C,gamma,hog_pca,inner_auc,thr_f2,calibration_usable,one_class_05,one_class_f2,n_train,n_held_out,C_at_grid_edge
+HOG,0,rbf,10.0,0.03,95% variance,0.7115959296086338,0.14,True,False,False,343,97,False
+HOG,1,rbf,0.1,scale,95% variance,0.7233372150856382,0.2,True,False,False,355,85,True
+HOG,2,linear,0.1,not used,95% variance,0.6013370915327073,0.35,True,False,False,346,94,False
+HOG,3,rbf,10.0,0.03,95% variance,0.6185360401283946,0.29,True,False,False,356,84,False
+HOG,4,rbf,1.0,0.1,95% variance,0.6859392780287353,0.21,True,False,False,360,80,False
+LBP,0,rbf,1.0,0.1,none,0.6892340348839895,0.24,True,False,False,343,97,False
+LBP,1,linear,0.1,not used,none,0.6868101456681321,0.26,True,False,False,355,85,False
+LBP,2,rbf,0.1,3.0,none,0.6554548340132625,0.3,True,False,False,346,94,True
+LBP,3,linear,0.1,not used,none,0.6000049829450919,0.3,True,False,False,356,84,False
+LBP,4,rbf,0.1,scale,none,0.6251814919958115,0.26,True,False,False,360,80,True
+Color,0,rbf,10.0,3.0,none,0.6530784677761766,0.29,True,False,False,343,97,False
+Color,1,rbf,0.1,3.0,none,0.6621199303649803,0.34,True,False,True,355,85,True
+Color,2,rbf,1.0,3.0,none,0.5836292196300825,0.36,True,False,False,346,94,False
+Color,3,rbf,10.0,3.0,none,0.6048746586526257,0.25,True,False,True,356,84,False
+Color,4,rbf,1.0,scale,none,0.6610087931168874,0.29,True,False,False,360,80,False
+HOG+LBP,0,linear,0.1,not used,95% variance,0.7185134469688123,0.23,True,False,False,343,97,False
+HOG+LBP,1,rbf,1.0,0.03,95% variance,0.6980801707490887,0.29,True,False,False,355,85,False
+HOG+LBP,2,rbf,0.1,scale,95% variance,0.6433152933301229,0.32,True,False,False,346,94,True
+HOG+LBP,3,linear,0.1,not used,95% variance,0.6189688602914556,0.3,True,False,False,356,84,False
+HOG+LBP,4,rbf,1.0,0.1,95% variance,0.6496020557725617,0.24,True,False,False,360,80,False
+HOG+Color,0,linear,0.1,not used,none,0.6853453912494293,0.28,True,False,False,343,97,False
+HOG+Color,1,linear,1.0,not used,95% variance,0.7573525196324931,0.26,True,False,False,355,85,False
+HOG+Color,2,linear,10.0,not used,95% variance,0.6654467718828159,0.18,True,False,False,346,94,False
+HOG+Color,3,linear,1.0,not used,95% variance,0.6634770501203737,0.22,True,False,False,356,84,False
+HOG+Color,4,rbf,0.1,3.0,none,0.6951799236878201,0.27,True,False,False,360,80,True
+LBP+Color,0,linear,0.1,not used,none,0.7045642653769921,0.27,True,False,False,343,97,False
+LBP+Color,1,rbf,0.1,3.0,none,0.72029659725164,0.34,True,False,True,355,85,True
+LBP+Color,2,rbf,0.1,3.0,none,0.6548985965003276,0.34,True,False,False,346,94,True
+LBP+Color,3,rbf,1.0,3.0,none,0.6204752185769374,0.28,True,False,False,356,84,False
+LBP+Color,4,rbf,1.0,3.0,none,0.7110520197274719,0.29,True,False,False,360,80,False
+HOG+LBP+Color,0,linear,0.1,not used,95% variance,0.72143661255078,0.17,True,False,False,343,97,False
+HOG+LBP+Color,1,rbf,10.0,0.03,none,0.7307971521826362,0.19,True,False,False,355,85,False
+HOG+LBP+Color,2,linear,1.0,not used,none,0.6586683788743755,0.2,True,False,False,346,94,False
+HOG+LBP+Color,3,linear,10.0,not used,none,0.6485399265288104,0.27,True,False,False,356,84,False
+HOG+LBP+Color,4,rbf,0.1,3.0,95% variance,0.681330777410395,0.27,True,False,False,360,80,True

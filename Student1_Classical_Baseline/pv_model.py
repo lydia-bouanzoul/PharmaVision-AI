@@ -10,7 +10,7 @@ from sklearn.compose import ColumnTransformer
 from sklearn.decomposition import PCA
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import fbeta_score, roc_auc_score
-from sklearn.model_selection import GridSearchCV, cross_val_predict
+from sklearn.model_selection import GridSearchCV
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.svm import SVC
@@ -109,23 +109,31 @@ class PlattCalibrator:
 
     A NEGATIVE slope means that, on inner predictions, higher scores were given to normal tablets.
     Using it would silently reverse the ranking and could make a below-chance model look good.
-    In that case we return 0.5 for every image: 'this model carries no usable information'."""
+    In that case we return the defective rate of the training images for every image.
+    This says 'the calibration failed'. It does NOT prove that the ranking of the SVM is useless."""
 
     def fit(self, scores, y):
         lr = LogisticRegression(C=1e6, max_iter=1000).fit(np.asarray(scores).reshape(-1, 1), y)
         self.slope_, self.intercept_ = float(lr.coef_[0, 0]), float(lr.intercept_[0])
-        self.usable_ = self.slope_ > 0
+        self.usable_, self.base_rate_ = self.slope_ > 0, float(np.mean(y))
         return self
 
     def predict(self, scores):
         scores = np.asarray(scores, dtype=float)
         if not self.usable_:
-            return np.full(len(scores), 0.5)
+            return np.full(len(scores), getattr(self, "base_rate_", 0.5))
         return 1.0 / (1.0 + np.exp(-np.clip(self.slope_ * scores + self.intercept_, -500, 500)))
 
 
 class CalibratedSVM:
-    """Tuned SVM pipeline + Platt calibration + F2 threshold, all learned with grouped inner folds."""
+    """Tuned SVM pipeline + Platt calibration + F2 threshold, all learned with grouped inner folds.
+
+    RELATIVE SCORE. The level of SVM scores depends on the defective rate of the images used to train
+    that SVM. When the scores of several inner folds are pooled, this level can hide or reverse the
+    ranking that exists inside every fold (Simpson's paradox). Before calibration, each score is
+    therefore measured relative to the scores that the SAME SVM gives to its OWN training images:
+        relative = (score - mean of training scores) / standard deviation of training scores
+    No label and no information of the predicted images is used."""
 
     def __init__(self, names, layout, cfg, fusion="balanced", memory=None, n_jobs=-1):
         self.names, self.layout, self.cfg = list(names), list(layout), cfg
@@ -140,21 +148,36 @@ class CalibratedSVM:
         search.fit(X, y)
         self.inner_auc_ = float(search.best_score_)
         self.params_ = readable_params(search.best_params_)
-        # Scores of images NOT used to fit the SVM that scores them (grouped).
-        scores = cross_val_predict(clone(search.best_estimator_), X, y, cv=splits,
-                                   method="decision_function", n_jobs=self.n_jobs)
+        # Relative scores of images NOT used to fit the SVM that scores them (grouped).
+        scores = np.full(len(y), np.nan)
+        for a, b in splits:
+            inner = clone(search.best_estimator_).fit(X[a], y[a])
+            mean, sd = self.score_level(inner.decision_function(X[a]))
+            scores[b] = (inner.decision_function(X[b]) - mean) / sd
+        assert np.isfinite(scores).all(), "Some images did not receive an inner prediction."
         self.platt_ = PlattCalibrator().fit(scores, y)
         self.thr_f2_ = best_f2_threshold(y, self.platt_.predict(scores))
         self.pipeline_ = search.best_estimator_
+        self.mean_, self.sd_ = self.score_level(self.pipeline_.decision_function(X))
         self.pipeline_.set_params(memory=None)             # do not store a temporary cache path
         self.memory = None
         return self
 
+    @staticmethod
+    def score_level(training_scores):
+        """Mean and standard deviation of the scores an SVM gives to its own training images."""
+        return float(np.mean(training_scores)), max(float(np.std(training_scores)), 1e-9)
+
     def decision_function(self, X):
+        """Raw SVM score (used for the AUC inside a fold)."""
         return self.pipeline_.decision_function(X)
 
+    def relative_score(self, X):
+        # Models saved before this correction have no mean_ / sd_: they keep their old behaviour.
+        return (self.decision_function(X) - getattr(self, "mean_", 0.0)) / getattr(self, "sd_", 1.0)
+
     def predict_proba_defective(self, X):
-        return self.platt_.predict(self.decision_function(X))
+        return self.platt_.predict(self.relative_score(X))
 
     # Shared team interface: images / files -> P(defective)
     def predict_proba(self, images):
@@ -186,7 +209,9 @@ def nested_cv(names, features, y, fold_ids, cfg, fusion="balanced", memory=None,
         out["thr_f2"][te] = model.thr_f2_
         out["fold_info"].append(dict(fold=int(f), n_train=len(tr), n_held_out=len(te),
                                      inner_auc=model.inner_auc_, thr_f2=model.thr_f2_,
-                                     calibration_usable=model.platt_.usable_, **model.params_))
+                                     calibration_usable=model.platt_.usable_,
+                                     one_class_05=len(np.unique(out["p"][te] >= 0.5)) == 1,
+                                     one_class_f2=len(np.unique(out["p"][te] >= model.thr_f2_)) == 1, **model.params_))
         if verbose:
             print(f"   fold {f}: held-out AUC {roc_auc_score(y[te], out['score'][te]):.3f} | "
                   f"{model.params_} | {time.time() - t0:.0f}s")

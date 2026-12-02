@@ -1,0 +1,51 @@
+{
+ "HOG": {
+  "kernel": "rbf",
+  "C": 1,
+  "gamma": 0.1,
+  "hog_pca": "95% variance",
+  "threshold_f2": 0.16
+ },
+ "LBP": {
+  "kernel": "linear",
+  "C": 0.1,
+  "gamma": "not used",
+  "hog_pca": "none",
+  "threshold_f2": 0.27
+ },
+ "Color": {
+  "kernel": "rbf",
+  "C": 1,
+  "gamma": 3.0,
+  "hog_pca": "none",
+  "threshold_f2": 0.27
+ },
+ "HOG+LBP": {
+  "kernel": "linear",
+  "C": 0.1,
+  "gamma": "not used",
+  "hog_pca": "none",
+  "threshold_f2": 0.23
+ },
+ "HOG+Color": {
+  "kernel": "linear",
+  "C": 1,
+  "gamma": "not used",
+  "hog_pca": "none",
+  "threshold_f2": 0.2
+ },
+ "LBP+Color": {
+  "kernel": "rbf",
+  "C": 1,
+  "gamma": 3.0,
+  "hog_pca": "none",
+  "threshold_f2": 0.27
+ },
+ "HOG+LBP+Color": {
+  "kernel": "linear",
+  "C": 100,
+  "gamma": "not used",
+  "hog_pca": "95% variance",
+  "threshold_f2": 0.12
+ }
+}

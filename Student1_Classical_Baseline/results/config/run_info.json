@@ -1,0 +1,28 @@
+{
+ "selected_combination": "HOG+LBP+Color",
+ "selection_rule": "mean outer-fold ROC-AUC (grouped)",
+ "seed": 42,
+ "class_mapping": {
+  "normal": 0,
+  "defective": 1
+ },
+ "run_key": "38cd72e23279",
+ "dataset_md5": "676563c85c9f727463a8d44d7b299f8b",
+ "folds_md5": "1022a5a7880ad82ac9143ffc904397e1",
+ "n_tablets": 42,
+ "versions": {
+  "python": "3.13.16",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scipy": "1.16.3",
+  "scikit-learn": "1.6.1",
+  "scikit-image": "0.25.2",
+  "opencv-python": "5.0.0.93",
+  "matplotlib": "3.10.0",
+  "joblib": "1.6.0"
+ },
+ "test_set_used": false,
+ "calibration": "Platt on relative SVM scores",
+ "notebook_version": "final (folds v2, calibration corrected)",
+ "date": "2026-12-01 23:00:13"
+}
